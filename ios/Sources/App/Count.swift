@@ -5,3 +5,5 @@ public func increment(_ value: Int) -> Int {
     count.wrappingIncrement(ordering: .relaxed)
     return count.load(ordering: .relaxed)
 }
+
+// Synthetic iOS edit
