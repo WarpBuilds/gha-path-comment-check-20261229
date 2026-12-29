@@ -1,0 +1,1 @@
+{"name":"example-smoke","version":"1.0.0","private":true,"scripts":{"test":"node --test smoke.test.js","lint":"node --check smoke.test.js"}}
