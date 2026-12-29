@@ -6,3 +6,5 @@ final class AppTests: XCTestCase {
         XCTAssertEqual(increment(1), 2)
     }
 }
+
+// Synthetic iOS edit
