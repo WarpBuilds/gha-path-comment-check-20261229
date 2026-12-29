@@ -30,6 +30,7 @@ jobs:
         id: filter
         with:
           filters: |
+            deliberately-invalid: [
             ios:
               - "ios/**"
               - ".github/workflows/ios.yml"
